@@ -1,4 +1,4 @@
-## Hi there 👋# Gustaw Wowrzeczka
+## Gustaw Wowrzeczka # 
 
 Econometrics and quantitative economics graduate at the University of Warsaw (also a sociology graduate, but who would care about that here...).
 
